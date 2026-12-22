@@ -62,3 +62,4 @@ Set the module chain order once and save it as your own preset. Then leave the D
 iZotope and Nectar are trademarks of their respective owner. The observations here are one engineer's subjective practice with the Windows release, and mix outcomes depend on the source vocal and session context.
 
 <!-- m:70c0580fbf -->
+
